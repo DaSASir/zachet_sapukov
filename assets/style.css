@@ -142,3 +142,27 @@ pre.wireframe {
   border-radius: 4px;
   font-size: 0.95rem;
 }
+
+/* Глава 12: сквозная трассировка */
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+table.trace {
+  min-width: 980px;
+  font-size: 0.88rem;
+}
+table.trace th,
+table.trace td {
+  vertical-align: top;
+}
+table.trace td:first-child {
+  min-width: 150px;
+}
+.explain {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-style: italic;
+  margin-top: 3px;
+}
