@@ -85,3 +85,29 @@ footer {
 .breadcrumb a { color: var(--muted); }
 code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
 pre { background: #f3f4f6; padding: 12px; border-radius: 6px; overflow-x: auto; }
+
+/* Глава 03: дерево функций и карта историй */
+pre.tree {
+  background: #f3f4f6;
+  padding: 16px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.story-map th,
+.story-map td {
+  text-align: center;
+}
+.story-map td:first-child,
+.story-map th:first-child {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.us {
+  border-left: 3px solid var(--accent);
+  padding-left: 14px;
+  margin: 14px 0;
+}
