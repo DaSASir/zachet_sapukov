@@ -121,3 +121,24 @@ pre.mermaid {
   overflow-x: auto;
   text-align: center;
 }
+
+/* Глава 05: wireframe и примечания */
+pre.wireframe {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 16px;
+  overflow-x: auto;
+  font-family: "Consolas", "Menlo", monospace;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  white-space: pre;
+}
+
+.note {
+  background: #eef2ff;
+  border-left: 4px solid var(--accent);
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
