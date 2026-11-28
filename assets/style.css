@@ -111,3 +111,13 @@ pre.tree {
   padding-left: 14px;
   margin: 14px 0;
 }
+
+/* Глава 04: схемы Mermaid */
+pre.mermaid {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 16px;
+  overflow-x: auto;
+  text-align: center;
+}
